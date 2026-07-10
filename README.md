@@ -1,4 +1,4 @@
-# LoanSense â€” KNN Loan Approval Prediction
+# LoanSense - KNN Loan Approval Prediction
 
 LoanSense is an end-to-end machine-learning project that predicts whether a loan application is likely to be **Approved** or **Rejected**. It combines a tuned K-Nearest Neighbors classifier with a FastAPI backend and a responsive Next.js frontend.
 
@@ -41,8 +41,8 @@ Important inputs include applicant income, coapplicant income, loan amount, loan
 | KNN comparison | 3 | 84.11% | 83.74% test |
 | Default KNN | 5 | 81.06% | 86.99% test |
 | KNN comparison | 7 | 80.45% | 84.55% test |
-| Tuned KNN | 19 | â€” | 79.83% cross-validation |
-| Final tuned evaluation | 19 | â€” | **85.37% test** |
+| Tuned KNN | 19 | N/A | 79.83% cross-validation |
+| Final tuned evaluation | 19 | N/A | **85.37% test** |
 
 GridSearchCV selected `k = 19` using five-fold cross-validation. The default model achieved a slightly higher score on this one held-out test split, while the tuned value was selected using performance averaged across multiple validation folds.
 
@@ -64,31 +64,31 @@ GridSearchCV selected `k = 19` using five-fold cross-validation. The default mod
 
 ```text
 Loan-Approval-Prediction-KNN/
-â”œâ”€â”€ 01_Data_Preprocessing/
-â”œâ”€â”€ 02_KNN_Model/
-â”œâ”€â”€ 04_Hyperparameter_Tuning/
-â”œâ”€â”€ 05_Model_Evaluation/
-â”œâ”€â”€ 06_Visualization/
-â”œâ”€â”€ 07_Web_Application/
-â”‚   â”œâ”€â”€ backend/
-â”‚   â”‚   â”œâ”€â”€ main.py
-â”‚   â”‚   â”œâ”€â”€ requirements.txt
-â”‚   â”‚   â””â”€â”€ model/
-â”‚   â”‚       â””â”€â”€ loan_knn_pipeline.joblib
-â”‚   â””â”€â”€ frontend/
-â”‚       â”œâ”€â”€ app/
-â”‚       â”‚   â”œâ”€â”€ api/predict/route.ts
-â”‚       â”‚   â”œâ”€â”€ page.tsx
-â”‚       â”‚   â”œâ”€â”€ layout.tsx
-â”‚       â”‚   â””â”€â”€ globals.css
-â”‚       â””â”€â”€ package.json
-â”œâ”€â”€ dataset/
-â”‚   â”œâ”€â”€ train.csv
-â”‚   â””â”€â”€ test.csv
-â”œâ”€â”€ notebook/
-â”‚   â””â”€â”€ Loan_Prediction_KNN.ipynb
-â”œâ”€â”€ README.md
-â””â”€â”€ .gitignore
+  01_Data_Preprocessing/
+  02_KNN_Model/
+  04_Hyperparameter_Tuning/
+  05_Model_Evaluation/
+  06_Visualization/
+  07_Web_Application/
+    backend/
+      main.py
+      requirements.txt
+      model/
+        loan_knn_pipeline.joblib
+    frontend/
+      app/
+        api/predict/route.ts
+        page.tsx
+        layout.tsx
+        globals.css
+      package.json
+  dataset/
+    train.csv
+    test.csv
+  notebook/
+    Loan_Prediction_KNN.ipynb
+  README.md
+  .gitignore
 ```
 
 ## Run locally
@@ -164,8 +164,6 @@ Example response:
 - How cross-validation gives a stronger basis for hyperparameter selection.
 - How to persist an entire preprocessing-and-model pipeline.
 - How to connect a machine-learning API to a modern web frontend.
-
-## Author
 
 ## Author
 
